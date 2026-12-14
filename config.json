@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "sound": "Pop",
+  "sound_input_required": "Funk",
+  "summary_max_chars": 110,
+  "skip_when_focused": true,
+  "title_prefix": "✓ ",
+  "log": false,
+  "backends": [
+    "hammerspoon",
+    "own_app",
+    "osascript"
+  ],
+  "drop_line_prefixes": [],
+  "strip_leading": ""
+}
